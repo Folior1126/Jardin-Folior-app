@@ -1,0 +1,2570 @@
+[
+  {
+    "nom": "Tomate",
+    "varietes": [
+      "Cœur de bœuf",
+      "Roma",
+      "Cerise",
+      "Saint-Pierre",
+      "Marmande"
+    ],
+    "calendrier": {
+      "exterieur": {
+        "semis": [
+          "Mars",
+          "Avril"
+        ],
+        "plantation": [
+          "Mai"
+        ],
+        "recolte": [
+          "Juillet",
+          "Août",
+          "Septembre"
+        ]
+      },
+      "serre": {
+        "semis": [
+          "Février",
+          "Mars"
+        ],
+        "plantation": [
+          "Avril"
+        ],
+        "recolte": [
+          "Juin",
+          "Juillet",
+          "Août",
+          "Septembre"
+        ]
+      }
+    }
+  },
+  {
+    "nom": "Poivron",
+    "varietes": [
+      "California Wonder",
+      "Yolo Wonder",
+      "Doux des Landes"
+    ],
+    "calendrier": {
+      "exterieur": {
+        "semis": [
+          "Mars"
+        ],
+        "plantation": [
+          "Mai"
+        ],
+        "recolte": [
+          "Août",
+          "Septembre"
+        ]
+      },
+      "serre": {
+        "semis": [
+          "Février",
+          "Mars"
+        ],
+        "plantation": [
+          "Avril"
+        ],
+        "recolte": [
+          "Juillet",
+          "Août",
+          "Septembre",
+          "Octobre"
+        ]
+      }
+    }
+  },
+  {
+    "nom": "Piment",
+    "varietes": [
+      "Espelette",
+      "Jalapeño",
+      "Cayenne"
+    ],
+    "calendrier": {
+      "exterieur": {
+        "semis": [
+          "Mars"
+        ],
+        "plantation": [
+          "Mai"
+        ],
+        "recolte": [
+          "Août",
+          "Septembre",
+          "Octobre"
+        ]
+      },
+      "serre": {
+        "semis": [
+          "Février",
+          "Mars"
+        ],
+        "plantation": [
+          "Avril"
+        ],
+        "recolte": [
+          "Juillet",
+          "Août",
+          "Septembre",
+          "Octobre"
+        ]
+      }
+    }
+  },
+  {
+    "nom": "Aubergine",
+    "varietes": [
+      "Barbentane",
+      "Black Beauty",
+      "Listada de Gandia"
+    ],
+    "calendrier": {
+      "exterieur": {
+        "semis": [
+          "Mars"
+        ],
+        "plantation": [
+          "Mai"
+        ],
+        "recolte": [
+          "Juillet",
+          "Août",
+          "Septembre"
+        ]
+      },
+      "serre": {
+        "semis": [
+          "Février",
+          "Mars"
+        ],
+        "plantation": [
+          "Avril"
+        ],
+        "recolte": [
+          "Juin",
+          "Juillet",
+          "Août",
+          "Septembre",
+          "Octobre"
+        ]
+      }
+    }
+  },
+  {
+    "nom": "Tomatillo",
+    "varietes": [
+      "Verde",
+      "Purple"
+    ],
+    "calendrier": {
+      "exterieur": {
+        "semis": [
+          "Mars",
+          "Avril"
+        ],
+        "plantation": [
+          "Mai"
+        ],
+        "recolte": [
+          "Août",
+          "Septembre"
+        ]
+      },
+      "serre": {
+        "semis": [
+          "Février",
+          "Mars"
+        ],
+        "plantation": [
+          "Avril"
+        ],
+        "recolte": [
+          "Juillet",
+          "Août",
+          "Septembre"
+        ]
+      }
+    }
+  },
+  {
+    "nom": "Physalis",
+    "varietes": [
+      "Peruviana",
+      "Cerise de terre"
+    ],
+    "calendrier": {
+      "exterieur": {
+        "semis": [
+          "Mars",
+          "Avril"
+        ],
+        "plantation": [
+          "Mai"
+        ],
+        "recolte": [
+          "Août",
+          "Septembre",
+          "Octobre"
+        ]
+      },
+      "serre": {
+        "semis": [
+          "Février",
+          "Mars"
+        ],
+        "plantation": [
+          "Avril"
+        ],
+        "recolte": [
+          "Juillet",
+          "Août",
+          "Septembre",
+          "Octobre"
+        ]
+      }
+    }
+  },
+  {
+    "nom": "Courgette",
+    "varietes": [
+      "Verte non coureuse",
+      "Gold Rush",
+      "Ronde de Nice"
+    ],
+    "calendrier": {
+      "exterieur": {
+        "semis": [
+          "Avril",
+          "Mai"
+        ],
+        "plantation": [
+          "Mai",
+          "Juin"
+        ],
+        "recolte": [
+          "Juillet",
+          "Août",
+          "Septembre"
+        ]
+      },
+      "serre": {
+        "semis": [
+          "Mars",
+          "Avril"
+        ],
+        "plantation": [
+          "Avril",
+          "Mai"
+        ],
+        "recolte": [
+          "Juin",
+          "Juillet",
+          "Août",
+          "Septembre"
+        ]
+      }
+    }
+  },
+  {
+    "nom": "Concombre",
+    "varietes": [
+      "Marketmore",
+      "Long Vert",
+      "Tanja"
+    ],
+    "calendrier": {
+      "exterieur": {
+        "semis": [
+          "Mai"
+        ],
+        "plantation": [
+          "Juin"
+        ],
+        "recolte": [
+          "Juillet",
+          "Août",
+          "Septembre"
+        ]
+      },
+      "serre": {
+        "semis": [
+          "Avril"
+        ],
+        "plantation": [
+          "Mai"
+        ],
+        "recolte": [
+          "Juin",
+          "Juillet",
+          "Août",
+          "Septembre"
+        ]
+      }
+    }
+  },
+  {
+    "nom": "Cornichon",
+    "varietes": [
+      "Fin de Meaux",
+      "Vert petit de Paris"
+    ],
+    "calendrier": {
+      "exterieur": {
+        "semis": [
+          "Mai"
+        ],
+        "plantation": [
+          "Juin"
+        ],
+        "recolte": [
+          "Juillet",
+          "Août"
+        ]
+      },
+      "serre": {
+        "semis": [
+          "Avril"
+        ],
+        "plantation": [
+          "Mai"
+        ],
+        "recolte": [
+          "Juin",
+          "Juillet",
+          "Août"
+        ]
+      }
+    }
+  },
+  {
+    "nom": "Potiron",
+    "varietes": [
+      "Rouge Vif d'Étampes",
+      "Potimarron"
+    ],
+    "calendrier": {
+      "exterieur": {
+        "semis": [
+          "Avril"
+        ],
+        "plantation": [
+          "Mai"
+        ],
+        "recolte": [
+          "Septembre",
+          "Octobre"
+        ]
+      },
+      "serre": {
+        "semis": [
+          "Mars",
+          "Avril"
+        ],
+        "plantation": [
+          "Avril"
+        ],
+        "recolte": [
+          "Août",
+          "Septembre",
+          "Octobre"
+        ]
+      }
+    }
+  },
+  {
+    "nom": "Courge musquée",
+    "varietes": [
+      "Muscade de Provence",
+      "Butternut"
+    ],
+    "calendrier": {
+      "exterieur": {
+        "semis": [
+          "Avril"
+        ],
+        "plantation": [
+          "Mai"
+        ],
+        "recolte": [
+          "Septembre",
+          "Octobre"
+        ]
+      },
+      "serre": {
+        "semis": [
+          "Mars",
+          "Avril"
+        ],
+        "plantation": [
+          "Avril"
+        ],
+        "recolte": [
+          "Août",
+          "Septembre",
+          "Octobre"
+        ]
+      }
+    }
+  },
+  {
+    "nom": "Melon",
+    "varietes": [
+      "Charentais",
+      "Cantaloup",
+      "Petit Gris de Rennes"
+    ],
+    "calendrier": {
+      "exterieur": {
+        "semis": [
+          "Mai"
+        ],
+        "plantation": [
+          "Juin"
+        ],
+        "recolte": [
+          "Août",
+          "Septembre"
+        ]
+      },
+      "serre": {
+        "semis": [
+          "Avril"
+        ],
+        "plantation": [
+          "Mai"
+        ],
+        "recolte": [
+          "Juillet",
+          "Août",
+          "Septembre"
+        ]
+      }
+    }
+  },
+  {
+    "nom": "Pastèque",
+    "varietes": [
+      "Sugar Baby",
+      "Crimson Sweet"
+    ],
+    "calendrier": {
+      "exterieur": {
+        "semis": [
+          "Mai"
+        ],
+        "plantation": [
+          "Juin"
+        ],
+        "recolte": [
+          "Août",
+          "Septembre"
+        ]
+      },
+      "serre": {
+        "semis": [
+          "Avril"
+        ],
+        "plantation": [
+          "Mai"
+        ],
+        "recolte": [
+          "Juillet",
+          "Août",
+          "Septembre"
+        ]
+      }
+    }
+  },
+  {
+    "nom": "Haricot vert",
+    "varietes": [
+      "Contender",
+      "Cupidon",
+      "Delinel"
+    ],
+    "calendrier": {
+      "exterieur": {
+        "semis": [
+          "Mai",
+          "Juin",
+          "Juillet"
+        ],
+        "plantation": [],
+        "recolte": [
+          "Juillet",
+          "Août",
+          "Septembre"
+        ]
+      },
+      "serre": {
+        "semis": [
+          "Avril",
+          "Mai",
+          "Juin"
+        ],
+        "plantation": [],
+        "recolte": [
+          "Juin",
+          "Juillet",
+          "Août",
+          "Septembre"
+        ]
+      }
+    }
+  },
+  {
+    "nom": "Haricot à rames",
+    "varietes": [
+      "Coco de Paimpol",
+      "Neckarkönigin"
+    ],
+    "calendrier": {
+      "exterieur": {
+        "semis": [
+          "Mai",
+          "Juin"
+        ],
+        "plantation": [],
+        "recolte": [
+          "Août",
+          "Septembre"
+        ]
+      },
+      "serre": {
+        "semis": [
+          "Avril",
+          "Mai"
+        ],
+        "plantation": [],
+        "recolte": [
+          "Juillet",
+          "Août",
+          "Septembre"
+        ]
+      }
+    }
+  },
+  {
+    "nom": "Pois",
+    "varietes": [
+      "Merveille de Kelvedon",
+      "Petit Provençal",
+      "Ambrosia"
+    ],
+    "calendrier": {
+      "exterieur": {
+        "semis": [
+          "Mars",
+          "Avril"
+        ],
+        "plantation": [],
+        "recolte": [
+          "Mai",
+          "Juin"
+        ]
+      },
+      "serre": {
+        "semis": [
+          "Février",
+          "Mars"
+        ],
+        "plantation": [],
+        "recolte": [
+          "Avril",
+          "Mai"
+        ]
+      }
+    }
+  },
+  {
+    "nom": "Fève",
+    "varietes": [
+      "Aguadulce",
+      "Sevilla"
+    ],
+    "calendrier": {
+      "exterieur": {
+        "semis": [
+          "Février",
+          "Mars"
+        ],
+        "plantation": [],
+        "recolte": [
+          "Mai",
+          "Juin"
+        ]
+      },
+      "serre": {
+        "semis": [
+          "Janvier",
+          "Février"
+        ],
+        "plantation": [],
+        "recolte": [
+          "Avril",
+          "Mai"
+        ]
+      }
+    }
+  },
+  {
+    "nom": "Carotte",
+    "varietes": [
+      "Nantaise",
+      "Touchon",
+      "Colmar"
+    ],
+    "calendrier": {
+      "exterieur": {
+        "semis": [
+          "Mars",
+          "Avril",
+          "Mai",
+          "Juin"
+        ],
+        "plantation": [],
+        "recolte": [
+          "Juin",
+          "Juillet",
+          "Août",
+          "Septembre",
+          "Octobre"
+        ]
+      },
+      "serre": {
+        "semis": [
+          "Février",
+          "Mars"
+        ],
+        "plantation": [],
+        "recolte": [
+          "Mai",
+          "Juin",
+          "Juillet"
+        ]
+      }
+    }
+  },
+  {
+    "nom": "Betterave",
+    "varietes": [
+      "Rouge de Détroit",
+      "Chioggia",
+      "Crapaudine"
+    ],
+    "calendrier": {
+      "exterieur": {
+        "semis": [
+          "Avril",
+          "Mai",
+          "Juin"
+        ],
+        "plantation": [],
+        "recolte": [
+          "Juillet",
+          "Août",
+          "Septembre",
+          "Octobre"
+        ]
+      },
+      "serre": {
+        "semis": [
+          "Mars",
+          "Avril"
+        ],
+        "plantation": [],
+        "recolte": [
+          "Juin",
+          "Juillet",
+          "Août"
+        ]
+      }
+    }
+  },
+  {
+    "nom": "Panais",
+    "varietes": [
+      "Hollow Crown",
+      "Tender and True"
+    ],
+    "calendrier": {
+      "exterieur": {
+        "semis": [
+          "Mars",
+          "Avril"
+        ],
+        "plantation": [],
+        "recolte": [
+          "Septembre",
+          "Octobre",
+          "Novembre"
+        ]
+      },
+      "serre": {
+        "semis": [
+          "Février",
+          "Mars"
+        ],
+        "plantation": [],
+        "recolte": [
+          "Août",
+          "Septembre",
+          "Octobre"
+        ]
+      }
+    }
+  },
+  {
+    "nom": "Navet",
+    "varietes": [
+      "De Milan",
+      "Boule d'Or",
+      "Des Vertus"
+    ],
+    "calendrier": {
+      "exterieur": {
+        "semis": [
+          "Mars",
+          "Avril",
+          "Août"
+        ],
+        "plantation": [],
+        "recolte": [
+          "Mai",
+          "Juin",
+          "Octobre",
+          "Novembre"
+        ]
+      },
+      "serre": {
+        "semis": [
+          "Février",
+          "Mars",
+          "Août"
+        ],
+        "plantation": [],
+        "recolte": [
+          "Avril",
+          "Mai",
+          "Septembre",
+          "Octobre"
+        ]
+      }
+    }
+  },
+  {
+    "nom": "Radis",
+    "varietes": [
+      "Flamboyant",
+      "National",
+      "18 jours"
+    ],
+    "calendrier": {
+      "exterieur": {
+        "semis": [
+          "Mars",
+          "Avril",
+          "Mai",
+          "Juin",
+          "Juillet",
+          "Août",
+          "Septembre"
+        ],
+        "plantation": [],
+        "recolte": [
+          "Avril",
+          "Mai",
+          "Juin",
+          "Juillet",
+          "Août",
+          "Septembre",
+          "Octobre"
+        ]
+      },
+      "serre": {
+        "semis": [
+          "Février",
+          "Mars",
+          "Octobre"
+        ],
+        "plantation": [],
+        "recolte": [
+          "Mars",
+          "Avril",
+          "Mai",
+          "Novembre"
+        ]
+      }
+    }
+  },
+  {
+    "nom": "Salsifis",
+    "varietes": [
+      "Blanc Amélioré",
+      "Mammouth"
+    ],
+    "calendrier": {
+      "exterieur": {
+        "semis": [
+          "Mars",
+          "Avril"
+        ],
+        "plantation": [],
+        "recolte": [
+          "Octobre",
+          "Novembre",
+          "Décembre"
+        ]
+      },
+      "serre": {
+        "semis": [
+          "Février",
+          "Mars"
+        ],
+        "plantation": [],
+        "recolte": [
+          "Septembre",
+          "Octobre",
+          "Novembre"
+        ]
+      }
+    }
+  },
+  {
+    "nom": "Scorsonère",
+    "varietes": [
+      "Géante Noire de Russie"
+    ],
+    "calendrier": {
+      "exterieur": {
+        "semis": [
+          "Mars",
+          "Avril"
+        ],
+        "plantation": [],
+        "recolte": [
+          "Octobre",
+          "Novembre",
+          "Décembre"
+        ]
+      },
+      "serre": {
+        "semis": [
+          "Février",
+          "Mars"
+        ],
+        "plantation": [],
+        "recolte": [
+          "Septembre",
+          "Octobre",
+          "Novembre"
+        ]
+      }
+    }
+  },
+  {
+    "nom": "Oignon",
+    "varietes": [
+      "Jaune Paille des Vertus",
+      "Rouge de Florence",
+      "Blanc de Paris"
+    ],
+    "calendrier": {
+      "exterieur": {
+        "semis": [
+          "Février",
+          "Mars"
+        ],
+        "plantation": [
+          "Mars",
+          "Avril"
+        ],
+        "recolte": [
+          "Juillet",
+          "Août"
+        ]
+      },
+      "serre": {
+        "semis": [
+          "Janvier",
+          "Février"
+        ],
+        "plantation": [
+          "Mars"
+        ],
+        "recolte": [
+          "Juin",
+          "Juillet",
+          "Août"
+        ]
+      }
+    }
+  },
+  {
+    "nom": "Échalote",
+    "varietes": [
+      "Grise de la Drôme",
+      "Jermor"
+    ],
+    "calendrier": {
+      "exterieur": {
+        "semis": [],
+        "plantation": [
+          "Février",
+          "Mars"
+        ],
+        "recolte": [
+          "Juillet"
+        ]
+      },
+      "serre": {
+        "semis": [],
+        "plantation": [
+          "Février",
+          "Mars"
+        ],
+        "recolte": [
+          "Juin",
+          "Juillet"
+        ]
+      }
+    }
+  },
+  {
+    "nom": "Ail",
+    "varietes": [
+      "Blanc de Lomagne",
+      "Violet de Cadours"
+    ],
+    "calendrier": {
+      "exterieur": {
+        "semis": [],
+        "plantation": [
+          "Octobre",
+          "Novembre",
+          "Février"
+        ],
+        "recolte": [
+          "Juin",
+          "Juillet"
+        ]
+      },
+      "serre": {
+        "semis": [],
+        "plantation": [
+          "Octobre",
+          "Novembre",
+          "Février"
+        ],
+        "recolte": [
+          "Juin",
+          "Juillet"
+        ]
+      }
+    }
+  },
+  {
+    "nom": "Pomme de terre",
+    "varietes": [
+      "Bintje",
+      "Charlotte",
+      "Amandine"
+    ],
+    "calendrier": {
+      "exterieur": {
+        "semis": [],
+        "plantation": [
+          "Mars",
+          "Avril"
+        ],
+        "recolte": [
+          "Juin",
+          "Juillet",
+          "Août",
+          "Septembre"
+        ]
+      },
+      "serre": {
+        "semis": [],
+        "plantation": [
+          "Mars"
+        ],
+        "recolte": [
+          "Juin",
+          "Juillet",
+          "Août"
+        ]
+      }
+    }
+  },
+  {
+    "nom": "Laitue / Salade",
+    "varietes": [
+      "Batavia",
+      "Feuille de chêne",
+      "Iceberg",
+      "Romaine"
+    ],
+    "calendrier": {
+      "exterieur": {
+        "semis": [
+          "Mars",
+          "Avril",
+          "Mai",
+          "Juin",
+          "Juillet",
+          "Août",
+          "Septembre"
+        ],
+        "plantation": [],
+        "recolte": [
+          "Mai",
+          "Juin",
+          "Juillet",
+          "Août",
+          "Septembre",
+          "Octobre"
+        ]
+      },
+      "serre": {
+        "semis": [
+          "Février",
+          "Mars",
+          "Octobre"
+        ],
+        "plantation": [],
+        "recolte": [
+          "Avril",
+          "Mai",
+          "Juin",
+          "Novembre"
+        ]
+      }
+    }
+  },
+  {
+    "nom": "Épinard",
+    "varietes": [
+      "Géant d'Hiver",
+      "Viroflay"
+    ],
+    "calendrier": {
+      "exterieur": {
+        "semis": [
+          "Mars",
+          "Avril",
+          "Août",
+          "Septembre"
+        ],
+        "plantation": [],
+        "recolte": [
+          "Mai",
+          "Juin",
+          "Octobre",
+          "Novembre"
+        ]
+      },
+      "serre": {
+        "semis": [
+          "Février",
+          "Mars",
+          "Octobre"
+        ],
+        "plantation": [],
+        "recolte": [
+          "Avril",
+          "Mai",
+          "Novembre"
+        ]
+      }
+    }
+  },
+  {
+    "nom": "Blette / Bette",
+    "varietes": [
+      "Verte à Carde Blanche",
+      "Bright Lights"
+    ],
+    "calendrier": {
+      "exterieur": {
+        "semis": [
+          "Avril",
+          "Mai"
+        ],
+        "plantation": [
+          "Mai"
+        ],
+        "recolte": [
+          "Juillet",
+          "Août",
+          "Septembre",
+          "Octobre"
+        ]
+      },
+      "serre": {
+        "semis": [
+          "Mars",
+          "Avril"
+        ],
+        "plantation": [
+          "Avril"
+        ],
+        "recolte": [
+          "Juin",
+          "Juillet",
+          "Août",
+          "Septembre"
+        ]
+      }
+    }
+  },
+  {
+    "nom": "Mâche",
+    "varietes": [
+      "À Grosse Graines",
+      "Valerianella"
+    ],
+    "calendrier": {
+      "exterieur": {
+        "semis": [
+          "Août",
+          "Septembre"
+        ],
+        "plantation": [],
+        "recolte": [
+          "Octobre",
+          "Novembre",
+          "Décembre"
+        ]
+      },
+      "serre": {
+        "semis": [
+          "Août",
+          "Septembre"
+        ],
+        "plantation": [],
+        "recolte": [
+          "Octobre",
+          "Novembre",
+          "Décembre"
+        ]
+      }
+    }
+  },
+  {
+    "nom": "Roquette",
+    "varietes": [
+      "Cultivée",
+      "Sauvage"
+    ],
+    "calendrier": {
+      "exterieur": {
+        "semis": [
+          "Mars",
+          "Avril",
+          "Août",
+          "Septembre"
+        ],
+        "plantation": [],
+        "recolte": [
+          "Mai",
+          "Juin",
+          "Octobre",
+          "Novembre"
+        ]
+      },
+      "serre": {
+        "semis": [
+          "Février",
+          "Mars",
+          "Septembre"
+        ],
+        "plantation": [],
+        "recolte": [
+          "Avril",
+          "Mai",
+          "Octobre"
+        ]
+      }
+    }
+  },
+  {
+    "nom": "Chou-fleur",
+    "varietes": [
+      "Romanesco",
+      "Alpha",
+      "Snowball"
+    ],
+    "calendrier": {
+      "exterieur": {
+        "semis": [
+          "Mars",
+          "Avril"
+        ],
+        "plantation": [
+          "Mai",
+          "Juin"
+        ],
+        "recolte": [
+          "Septembre",
+          "Octobre"
+        ]
+      },
+      "serre": {
+        "semis": [
+          "Février",
+          "Mars"
+        ],
+        "plantation": [
+          "Avril",
+          "Mai"
+        ],
+        "recolte": [
+          "Août",
+          "Septembre",
+          "Octobre"
+        ]
+      }
+    }
+  },
+  {
+    "nom": "Chou cabus",
+    "varietes": [
+      "Quintal d'Alsace",
+      "Tête de Pierre"
+    ],
+    "calendrier": {
+      "exterieur": {
+        "semis": [
+          "Mars",
+          "Avril"
+        ],
+        "plantation": [
+          "Mai"
+        ],
+        "recolte": [
+          "Août",
+          "Septembre",
+          "Octobre"
+        ]
+      },
+      "serre": {
+        "semis": [
+          "Février",
+          "Mars"
+        ],
+        "plantation": [
+          "Avril"
+        ],
+        "recolte": [
+          "Juillet",
+          "Août",
+          "Septembre",
+          "Octobre"
+        ]
+      }
+    }
+  },
+  {
+    "nom": "Chou de Bruxelles",
+    "varietes": [
+      "Groninger",
+      "Catskill"
+    ],
+    "calendrier": {
+      "exterieur": {
+        "semis": [
+          "Mars"
+        ],
+        "plantation": [
+          "Mai"
+        ],
+        "recolte": [
+          "Octobre",
+          "Novembre",
+          "Décembre"
+        ]
+      },
+      "serre": {
+        "semis": [
+          "Février",
+          "Mars"
+        ],
+        "plantation": [
+          "Avril"
+        ],
+        "recolte": [
+          "Septembre",
+          "Octobre",
+          "Novembre",
+          "Décembre"
+        ]
+      }
+    }
+  },
+  {
+    "nom": "Chou kale",
+    "varietes": [
+      "Nero di Toscana",
+      "Red Russian"
+    ],
+    "calendrier": {
+      "exterieur": {
+        "semis": [
+          "Mars",
+          "Avril"
+        ],
+        "plantation": [
+          "Mai"
+        ],
+        "recolte": [
+          "Septembre",
+          "Octobre",
+          "Novembre"
+        ]
+      },
+      "serre": {
+        "semis": [
+          "Février",
+          "Mars"
+        ],
+        "plantation": [
+          "Avril"
+        ],
+        "recolte": [
+          "Août",
+          "Septembre",
+          "Octobre",
+          "Novembre"
+        ]
+      }
+    }
+  },
+  {
+    "nom": "Chou-rave",
+    "varietes": [
+      "Violet de Vienne",
+      "Superschmelz"
+    ],
+    "calendrier": {
+      "exterieur": {
+        "semis": [
+          "Mars",
+          "Avril",
+          "Juillet"
+        ],
+        "plantation": [
+          "Mai",
+          "Août"
+        ],
+        "recolte": [
+          "Juin",
+          "Juillet",
+          "Octobre"
+        ]
+      },
+      "serre": {
+        "semis": [
+          "Février",
+          "Mars"
+        ],
+        "plantation": [
+          "Avril",
+          "Juillet"
+        ],
+        "recolte": [
+          "Mai",
+          "Juin",
+          "Septembre",
+          "Octobre"
+        ]
+      }
+    }
+  },
+  {
+    "nom": "Poireau",
+    "varietes": [
+      "D'Hiver",
+      "Monstrueux de Carentan"
+    ],
+    "calendrier": {
+      "exterieur": {
+        "semis": [
+          "Mars",
+          "Avril"
+        ],
+        "plantation": [
+          "Mai",
+          "Juin"
+        ],
+        "recolte": [
+          "Octobre",
+          "Novembre",
+          "Décembre"
+        ]
+      },
+      "serre": {
+        "semis": [
+          "Février",
+          "Mars"
+        ],
+        "plantation": [
+          "Avril",
+          "Mai"
+        ],
+        "recolte": [
+          "Septembre",
+          "Octobre",
+          "Novembre",
+          "Décembre"
+        ]
+      }
+    }
+  },
+  {
+    "nom": "Ciboule / Cive",
+    "varietes": [
+      "Ciboule de Chine",
+      "Cive commune"
+    ],
+    "calendrier": {
+      "exterieur": {
+        "semis": [
+          "Mars",
+          "Avril"
+        ],
+        "plantation": [
+          "Mai"
+        ],
+        "recolte": [
+          "Juin",
+          "Juillet",
+          "Août",
+          "Septembre"
+        ]
+      },
+      "serre": {
+        "semis": [
+          "Février",
+          "Mars"
+        ],
+        "plantation": [
+          "Avril"
+        ],
+        "recolte": [
+          "Mai",
+          "Juin",
+          "Juillet",
+          "Août",
+          "Septembre"
+        ]
+      }
+    }
+  },
+  {
+    "nom": "Persil",
+    "varietes": [
+      "Plat",
+      "Frisé"
+    ],
+    "calendrier": {
+      "exterieur": {
+        "semis": [
+          "Mars",
+          "Avril"
+        ],
+        "plantation": [],
+        "recolte": [
+          "Mai",
+          "Juin",
+          "Juillet",
+          "Août",
+          "Septembre",
+          "Octobre"
+        ]
+      },
+      "serre": {
+        "semis": [
+          "Février",
+          "Mars"
+        ],
+        "plantation": [],
+        "recolte": [
+          "Avril",
+          "Mai",
+          "Juin",
+          "Juillet",
+          "Août",
+          "Septembre",
+          "Octobre"
+        ]
+      }
+    }
+  },
+  {
+    "nom": "Basilic",
+    "varietes": [
+      "Genovese",
+      "Pourpre",
+      "Thaï"
+    ],
+    "calendrier": {
+      "exterieur": {
+        "semis": [
+          "Avril",
+          "Mai"
+        ],
+        "plantation": [
+          "Mai",
+          "Juin"
+        ],
+        "recolte": [
+          "Juin",
+          "Juillet",
+          "Août",
+          "Septembre"
+        ]
+      },
+      "serre": {
+        "semis": [
+          "Mars",
+          "Avril"
+        ],
+        "plantation": [
+          "Avril"
+        ],
+        "recolte": [
+          "Mai",
+          "Juin",
+          "Juillet",
+          "Août",
+          "Septembre",
+          "Octobre"
+        ]
+      }
+    }
+  },
+  {
+    "nom": "Coriandre",
+    "varietes": [
+      "Santo",
+      "Marino"
+    ],
+    "calendrier": {
+      "exterieur": {
+        "semis": [
+          "Mars",
+          "Avril",
+          "Août",
+          "Septembre"
+        ],
+        "plantation": [],
+        "recolte": [
+          "Mai",
+          "Juin",
+          "Octobre"
+        ]
+      },
+      "serre": {
+        "semis": [
+          "Février",
+          "Mars",
+          "Septembre"
+        ],
+        "plantation": [],
+        "recolte": [
+          "Avril",
+          "Mai",
+          "Octobre"
+        ]
+      }
+    }
+  },
+  {
+    "nom": "Aneth",
+    "varietes": [
+      "Commun",
+      "Fernleaf"
+    ],
+    "calendrier": {
+      "exterieur": {
+        "semis": [
+          "Avril",
+          "Mai"
+        ],
+        "plantation": [],
+        "recolte": [
+          "Juin",
+          "Juillet",
+          "Août"
+        ]
+      },
+      "serre": {
+        "semis": [
+          "Mars",
+          "Avril"
+        ],
+        "plantation": [],
+        "recolte": [
+          "Mai",
+          "Juin",
+          "Juillet",
+          "Août"
+        ]
+      }
+    }
+  },
+  {
+    "nom": "Cerfeuil",
+    "varietes": [
+      "Commun",
+      "Moss Curled"
+    ],
+    "calendrier": {
+      "exterieur": {
+        "semis": [
+          "Mars",
+          "Avril",
+          "Septembre"
+        ],
+        "plantation": [],
+        "recolte": [
+          "Mai",
+          "Juin",
+          "Octobre"
+        ]
+      },
+      "serre": {
+        "semis": [
+          "Février",
+          "Mars",
+          "Septembre"
+        ],
+        "plantation": [],
+        "recolte": [
+          "Avril",
+          "Mai",
+          "Octobre"
+        ]
+      }
+    }
+  },
+  {
+    "nom": "Ciboulette",
+    "varietes": [
+      "Allium schoenoprasum"
+    ],
+    "calendrier": {
+      "exterieur": {
+        "semis": [
+          "Mars",
+          "Avril"
+        ],
+        "plantation": [
+          "Mai"
+        ],
+        "recolte": [
+          "Mai",
+          "Juin",
+          "Juillet",
+          "Août",
+          "Septembre"
+        ]
+      },
+      "serre": {
+        "semis": [
+          "Février",
+          "Mars"
+        ],
+        "plantation": [
+          "Avril"
+        ],
+        "recolte": [
+          "Avril",
+          "Mai",
+          "Juin",
+          "Juillet",
+          "Août",
+          "Septembre"
+        ]
+      }
+    }
+  },
+  {
+    "nom": "Thym",
+    "varietes": [
+      "Commun",
+      "Citron"
+    ],
+    "calendrier": {
+      "exterieur": {
+        "semis": [
+          "Mars",
+          "Avril"
+        ],
+        "plantation": [
+          "Avril"
+        ],
+        "recolte": [
+          "Mai",
+          "Juin",
+          "Juillet",
+          "Août",
+          "Septembre",
+          "Octobre"
+        ]
+      },
+      "serre": {
+        "semis": [
+          "Février",
+          "Mars"
+        ],
+        "plantation": [
+          "Mars"
+        ],
+        "recolte": [
+          "Avril",
+          "Mai",
+          "Juin",
+          "Juillet",
+          "Août",
+          "Septembre",
+          "Octobre"
+        ]
+      }
+    }
+  },
+  {
+    "nom": "Romarin",
+    "varietes": [
+      "Officinal",
+      "Prostratus"
+    ],
+    "calendrier": {
+      "exterieur": {
+        "semis": [
+          "Mars",
+          "Avril"
+        ],
+        "plantation": [
+          "Avril"
+        ],
+        "recolte": [
+          "Mai",
+          "Juin",
+          "Juillet",
+          "Août",
+          "Septembre",
+          "Octobre"
+        ]
+      },
+      "serre": {
+        "semis": [
+          "Février",
+          "Mars"
+        ],
+        "plantation": [
+          "Mars"
+        ],
+        "recolte": [
+          "Avril",
+          "Mai",
+          "Juin",
+          "Juillet",
+          "Août",
+          "Septembre",
+          "Octobre"
+        ]
+      }
+    }
+  },
+  {
+    "nom": "Origan",
+    "varietes": [
+      "Vulgare",
+      "Greek"
+    ],
+    "calendrier": {
+      "exterieur": {
+        "semis": [
+          "Mars",
+          "Avril"
+        ],
+        "plantation": [
+          "Mai"
+        ],
+        "recolte": [
+          "Juin",
+          "Juillet",
+          "Août",
+          "Septembre"
+        ]
+      },
+      "serre": {
+        "semis": [
+          "Février",
+          "Mars"
+        ],
+        "plantation": [
+          "Avril"
+        ],
+        "recolte": [
+          "Mai",
+          "Juin",
+          "Juillet",
+          "Août",
+          "Septembre"
+        ]
+      }
+    }
+  },
+  {
+    "nom": "Sauge",
+    "varietes": [
+      "Officinale",
+      "Ananas"
+    ],
+    "calendrier": {
+      "exterieur": {
+        "semis": [
+          "Mars",
+          "Avril"
+        ],
+        "plantation": [
+          "Mai"
+        ],
+        "recolte": [
+          "Juin",
+          "Juillet",
+          "Août",
+          "Septembre",
+          "Octobre"
+        ]
+      },
+      "serre": {
+        "semis": [
+          "Février",
+          "Mars"
+        ],
+        "plantation": [
+          "Avril"
+        ],
+        "recolte": [
+          "Mai",
+          "Juin",
+          "Juillet",
+          "Août",
+          "Septembre",
+          "Octobre"
+        ]
+      }
+    }
+  },
+  {
+    "nom": "Menthe",
+    "varietes": [
+      "Verte",
+      "Poivrée",
+      "Marocaine"
+    ],
+    "calendrier": {
+      "exterieur": {
+        "semis": [
+          "Mars",
+          "Avril"
+        ],
+        "plantation": [
+          "Mai"
+        ],
+        "recolte": [
+          "Mai",
+          "Juin",
+          "Juillet",
+          "Août",
+          "Septembre",
+          "Octobre"
+        ]
+      },
+      "serre": {
+        "semis": [
+          "Février",
+          "Mars"
+        ],
+        "plantation": [
+          "Avril"
+        ],
+        "recolte": [
+          "Avril",
+          "Mai",
+          "Juin",
+          "Juillet",
+          "Août",
+          "Septembre",
+          "Octobre"
+        ]
+      }
+    }
+  },
+  {
+    "nom": "Estragon",
+    "varietes": [
+      "Français",
+      "Russe"
+    ],
+    "calendrier": {
+      "exterieur": {
+        "semis": [
+          "Mars",
+          "Avril"
+        ],
+        "plantation": [
+          "Avril"
+        ],
+        "recolte": [
+          "Mai",
+          "Juin",
+          "Juillet",
+          "Août",
+          "Septembre"
+        ]
+      },
+      "serre": {
+        "semis": [
+          "Février",
+          "Mars"
+        ],
+        "plantation": [
+          "Mars"
+        ],
+        "recolte": [
+          "Avril",
+          "Mai",
+          "Juin",
+          "Juillet",
+          "Août",
+          "Septembre"
+        ]
+      }
+    }
+  },
+  {
+    "nom": "Oseille",
+    "varietes": [
+      "Large de Belleville"
+    ],
+    "calendrier": {
+      "exterieur": {
+        "semis": [
+          "Mars",
+          "Avril"
+        ],
+        "plantation": [
+          "Avril"
+        ],
+        "recolte": [
+          "Mai",
+          "Juin",
+          "Juillet",
+          "Août",
+          "Septembre"
+        ]
+      },
+      "serre": {
+        "semis": [
+          "Février",
+          "Mars"
+        ],
+        "plantation": [
+          "Mars"
+        ],
+        "recolte": [
+          "Avril",
+          "Mai",
+          "Juin",
+          "Juillet",
+          "Août",
+          "Septembre"
+        ]
+      }
+    }
+  },
+  {
+    "nom": "Capucine",
+    "varietes": [
+      "Jewel Mix",
+      "Empress of India"
+    ],
+    "calendrier": {
+      "exterieur": {
+        "semis": [
+          "Mai"
+        ],
+        "plantation": [],
+        "recolte": [
+          "Juillet",
+          "Août",
+          "Septembre"
+        ]
+      },
+      "serre": {
+        "semis": [
+          "Avril"
+        ],
+        "plantation": [],
+        "recolte": [
+          "Juin",
+          "Juillet",
+          "Août",
+          "Septembre"
+        ]
+      }
+    }
+  },
+  {
+    "nom": "Bourrache",
+    "varietes": [
+      "Officinale"
+    ],
+    "calendrier": {
+      "exterieur": {
+        "semis": [
+          "Avril",
+          "Mai"
+        ],
+        "plantation": [],
+        "recolte": [
+          "Juin",
+          "Juillet",
+          "Août",
+          "Septembre"
+        ]
+      },
+      "serre": {
+        "semis": [
+          "Mars",
+          "Avril"
+        ],
+        "plantation": [],
+        "recolte": [
+          "Mai",
+          "Juin",
+          "Juillet",
+          "Août"
+        ]
+      }
+    }
+  },
+  {
+    "nom": "Souci / Calendula",
+    "varietes": [
+      "Officinal",
+      "Pacific Beauty"
+    ],
+    "calendrier": {
+      "exterieur": {
+        "semis": [
+          "Avril",
+          "Mai"
+        ],
+        "plantation": [],
+        "recolte": [
+          "Juin",
+          "Juillet",
+          "Août",
+          "Septembre",
+          "Octobre"
+        ]
+      },
+      "serre": {
+        "semis": [
+          "Mars",
+          "Avril"
+        ],
+        "plantation": [],
+        "recolte": [
+          "Mai",
+          "Juin",
+          "Juillet",
+          "Août",
+          "Septembre"
+        ]
+      }
+    }
+  },
+  {
+    "nom": "Pensée",
+    "varietes": [
+      "Viola x wittrockiana"
+    ],
+    "calendrier": {
+      "exterieur": {
+        "semis": [
+          "Août",
+          "Septembre"
+        ],
+        "plantation": [],
+        "recolte": [
+          "Octobre",
+          "Novembre",
+          "Mars",
+          "Avril"
+        ]
+      },
+      "serre": {
+        "semis": [
+          "Août",
+          "Septembre"
+        ],
+        "plantation": [],
+        "recolte": [
+          "Octobre",
+          "Novembre",
+          "Mars",
+          "Avril"
+        ]
+      }
+    }
+  },
+  {
+    "nom": "Fenouil",
+    "varietes": [
+      "Florence",
+      "Romanesco"
+    ],
+    "calendrier": {
+      "exterieur": {
+        "semis": [
+          "Avril",
+          "Mai",
+          "Juin"
+        ],
+        "plantation": [
+          "Juin"
+        ],
+        "recolte": [
+          "Août",
+          "Septembre",
+          "Octobre"
+        ]
+      },
+      "serre": {
+        "semis": [
+          "Mars",
+          "Avril",
+          "Mai"
+        ],
+        "plantation": [
+          "Mai"
+        ],
+        "recolte": [
+          "Juillet",
+          "Août",
+          "Septembre"
+        ]
+      }
+    }
+  },
+  {
+    "nom": "Céleri branche",
+    "varietes": [
+      "Tall Utah",
+      "Doré"
+    ],
+    "calendrier": {
+      "exterieur": {
+        "semis": [
+          "Février",
+          "Mars"
+        ],
+        "plantation": [
+          "Mai"
+        ],
+        "recolte": [
+          "Août",
+          "Septembre",
+          "Octobre"
+        ]
+      },
+      "serre": {
+        "semis": [
+          "Janvier",
+          "Février"
+        ],
+        "plantation": [
+          "Avril"
+        ],
+        "recolte": [
+          "Juillet",
+          "Août",
+          "Septembre",
+          "Octobre"
+        ]
+      }
+    }
+  },
+  {
+    "nom": "Céleri-rave",
+    "varietes": [
+      "Monarch",
+      "Prinz"
+    ],
+    "calendrier": {
+      "exterieur": {
+        "semis": [
+          "Février",
+          "Mars"
+        ],
+        "plantation": [
+          "Mai"
+        ],
+        "recolte": [
+          "Septembre",
+          "Octobre"
+        ]
+      },
+      "serre": {
+        "semis": [
+          "Janvier",
+          "Février"
+        ],
+        "plantation": [
+          "Avril"
+        ],
+        "recolte": [
+          "Août",
+          "Septembre",
+          "Octobre"
+        ]
+      }
+    }
+  },
+  {
+    "nom": "Brocoli",
+    "varietes": [
+      "Calabrese",
+      "Green Magic"
+    ],
+    "calendrier": {
+      "exterieur": {
+        "semis": [
+          "Mars",
+          "Avril"
+        ],
+        "plantation": [
+          "Mai"
+        ],
+        "recolte": [
+          "Août",
+          "Septembre"
+        ]
+      },
+      "serre": {
+        "semis": [
+          "Février",
+          "Mars"
+        ],
+        "plantation": [
+          "Avril"
+        ],
+        "recolte": [
+          "Juillet",
+          "Août",
+          "Septembre"
+        ]
+      }
+    }
+  },
+  {
+    "nom": "Pak choï",
+    "varietes": [
+      "Joi Choi",
+      "Red Choi"
+    ],
+    "calendrier": {
+      "exterieur": {
+        "semis": [
+          "Mars",
+          "Avril",
+          "Août"
+        ],
+        "plantation": [
+          "Avril",
+          "Septembre"
+        ],
+        "recolte": [
+          "Mai",
+          "Juin",
+          "Octobre"
+        ]
+      },
+      "serre": {
+        "semis": [
+          "Février",
+          "Mars",
+          "Août"
+        ],
+        "plantation": [
+          "Mars",
+          "Septembre"
+        ],
+        "recolte": [
+          "Avril",
+          "Mai",
+          "Octobre"
+        ]
+      }
+    }
+  },
+  {
+    "nom": "Chou chinois (Pe-tsaï)",
+    "varietes": [
+      "Granaat",
+      "Bilko"
+    ],
+    "calendrier": {
+      "exterieur": {
+        "semis": [
+          "Juillet",
+          "Août"
+        ],
+        "plantation": [
+          "Août"
+        ],
+        "recolte": [
+          "Septembre",
+          "Octobre"
+        ]
+      },
+      "serre": {
+        "semis": [
+          "Juillet"
+        ],
+        "plantation": [
+          "Août"
+        ],
+        "recolte": [
+          "Septembre",
+          "Octobre"
+        ]
+      }
+    }
+  },
+  {
+    "nom": "Cresson alénois",
+    "varietes": [
+      "Commun"
+    ],
+    "calendrier": {
+      "exterieur": {
+        "semis": [
+          "Mars",
+          "Avril",
+          "Septembre"
+        ],
+        "plantation": [],
+        "recolte": [
+          "Avril",
+          "Mai",
+          "Octobre"
+        ]
+      },
+      "serre": {
+        "semis": [
+          "Février",
+          "Mars",
+          "Septembre"
+        ],
+        "plantation": [],
+        "recolte": [
+          "Mars",
+          "Avril",
+          "Octobre"
+        ]
+      }
+    }
+  },
+  {
+    "nom": "Topinambour",
+    "varietes": [
+      "Fuseau",
+      "Violet de Rennes"
+    ],
+    "calendrier": {
+      "exterieur": {
+        "semis": [],
+        "plantation": [
+          "Mars",
+          "Avril"
+        ],
+        "recolte": [
+          "Octobre",
+          "Novembre"
+        ]
+      },
+      "serre": {
+        "semis": [],
+        "plantation": [
+          "Mars"
+        ],
+        "recolte": [
+          "Septembre",
+          "Octobre",
+          "Novembre"
+        ]
+      }
+    }
+  },
+  {
+    "nom": "Patate douce",
+    "varietes": [
+      "Beauregard",
+      "O'Henry"
+    ],
+    "calendrier": {
+      "exterieur": {
+        "semis": [],
+        "plantation": [
+          "Mai"
+        ],
+        "recolte": [
+          "Septembre",
+          "Octobre"
+        ]
+      },
+      "serre": {
+        "semis": [
+          "Avril"
+        ],
+        "plantation": [
+          "Mai"
+        ],
+        "recolte": [
+          "Août",
+          "Septembre",
+          "Octobre"
+        ]
+      }
+    }
+  },
+  {
+    "nom": "Tétragone",
+    "varietes": [
+      "Cornue"
+    ],
+    "calendrier": {
+      "exterieur": {
+        "semis": [
+          "Avril",
+          "Mai"
+        ],
+        "plantation": [
+          "Mai"
+        ],
+        "recolte": [
+          "Juillet",
+          "Août",
+          "Septembre"
+        ]
+      },
+      "serre": {
+        "semis": [
+          "Mars",
+          "Avril"
+        ],
+        "plantation": [
+          "Avril"
+        ],
+        "recolte": [
+          "Juin",
+          "Juillet",
+          "Août",
+          "Septembre"
+        ]
+      }
+    }
+  },
+  {
+    "nom": "Ciboulettes d'hiver (Allium fistulosum)",
+    "varietes": [
+      "Ishikura"
+    ],
+    "calendrier": {
+      "exterieur": {
+        "semis": [
+          "Mars",
+          "Avril"
+        ],
+        "plantation": [
+          "Mai"
+        ],
+        "recolte": [
+          "Juin",
+          "Juillet",
+          "Août",
+          "Septembre"
+        ]
+      },
+      "serre": {
+        "semis": [
+          "Février",
+          "Mars"
+        ],
+        "plantation": [
+          "Avril"
+        ],
+        "recolte": [
+          "Mai",
+          "Juin",
+          "Juillet",
+          "Août",
+          "Septembre"
+        ]
+      }
+    }
+  },
+  {
+    "nom": "Oseille épinard",
+    "varietes": [
+      "Rumex patientia"
+    ],
+    "calendrier": {
+      "exterieur": {
+        "semis": [
+          "Mars",
+          "Avril"
+        ],
+        "plantation": [
+          "Avril"
+        ],
+        "recolte": [
+          "Mai",
+          "Juin",
+          "Juillet",
+          "Août",
+          "Septembre"
+        ]
+      },
+      "serre": {
+        "semis": [
+          "Février",
+          "Mars"
+        ],
+        "plantation": [
+          "Mars"
+        ],
+        "recolte": [
+          "Avril",
+          "Mai",
+          "Juin",
+          "Juillet",
+          "Août",
+          "Septembre"
+        ]
+      }
+    }
+  }
+]
